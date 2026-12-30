@@ -112,6 +112,7 @@ Name | Description
 ### Source Code Analysis Tools
 Name | Description
 ---- | ----
+[PinFence](https://github.com/NGrey9/pinfence) | Offline, zero-dependency MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and SHA-256 `mcp.lock.json` rug-pull verifier (MIT open core).
 [pyup](https://pyup.io/) | Automated Security and Dependency Updates
 [RIPS](https://www.ripstech.com/) | PHP Security Analysis
 [Retire.js](http://retirejs.github.io/retire.js/) | detecting the use of JavaScript libraries with known vulnerabilities
