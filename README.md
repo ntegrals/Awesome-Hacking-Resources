@@ -314,6 +314,7 @@ Name    |    Description
 [reconFTW](https://github.com/six2dez/reconftw) | End-to-end recon automation chaining 50+ tools for subdomains, vulns, and OSINT
 [IntelOwl](https://github.com/intelowlproject/IntelOwl) | OSINT solution that aggregates 100+ analyzers (threat intel, malware, observables)
 [OSINT Framework](https://osintframework.com/) | Web-based directory of OSINT resources organised by data type
+[Sumlator](https://sumlator.com/explorer) | Free, zero-auth passive web-stack & HTTP header search engine across 6.5M+ crawled sites, 126M-domain backlink graph, reverse IP/subnet pivoting, brand ownership networks, and 20-tool MCP server
 [Bellingcat Online Investigation Toolkit](https://www.bellingcat.com/resources/) | Bellingcat's curated, regularly updated toolkit and how-to guides
 [Have I Been Pwned](https://haveibeenpwned.com/) | Check whether emails/usernames appear in known data breaches
 [Hunter.io](https://hunter.io/) | Find and verify professional email addresses tied to a domain
